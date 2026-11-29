@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-11-29T04:59:55+09:00",
+  "generatedAt": "2026-11-29T16:24:33+09:00",
   "articles": [
+    {
+      "id": "10952853",
+      "title": "Shinsegae Duty Free launches prepaid transit card for foreign tourists",
+      "url": "https://www.koreaherald.com/article/10952853",
+      "date": "Nov. 29, 2026",
+      "dateKo": "2026. 11. 29.",
+      "isoDate": "2026-11-29",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.77df67c7503849cf82b895e8457acc82_P1.jpg"
+    },
+    {
+      "id": "10952852",
+      "title": "LG Uplus to launch nationwide standalone 5G service",
+      "url": "https://www.koreaherald.com/article/10952852",
+      "date": "Nov. 29, 2026",
+      "dateKo": "2026. 11. 29.",
+      "isoDate": "2026-11-29",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.95d09606cde04ac3b2b7b5f2ae2a6faa_P1.jpg"
+    },
+    {
+      "id": "10952757",
+      "title": "KFCC, UN partner to expand financial access across Asia-Pacific",
+      "url": "https://www.koreaherald.com/article/10952757",
+      "date": "Nov. 29, 2026",
+      "dateKo": "2026. 11. 29.",
+      "isoDate": "2026-11-29",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/11/29/news-p.v1.20261129.c922a91e266043df9e63de6e23e2f315_P1.png"
+    },
     {
       "id": "10949349",
       "title": "AmCham hosts Korea-US AI talks with Apple, AWS and Qualcomm",
