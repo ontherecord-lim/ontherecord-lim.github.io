@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-01T10:59:40+09:00",
+  "generatedAt": "2026-12-02T11:23:54+09:00",
   "articles": [
+    {
+      "id": "10956449",
+      "title": "Innocean tops Korea Advertising Awards for second year with 3 grand prizes",
+      "url": "https://www.koreaherald.com/article/10956449",
+      "date": "Dec. 2, 2026",
+      "dateKo": "2026. 12. 2.",
+      "isoDate": "2026-12-02",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.3bb0251b1b4743a1b944f64d704392b1_P1.jpg"
+    },
+    {
+      "id": "10955733",
+      "title": "Novelis supplies recycled aluminum for Hyundai’s next-generation vehicles",
+      "url": "https://www.koreaherald.com/article/10955733",
+      "date": "Dec. 1, 2026",
+      "dateKo": "2026. 12. 1.",
+      "isoDate": "2026-12-01",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/01/news-p.v1.20261201.e8f231ef60a445e88615314f0900fd6c_P1.jpg"
+    },
+    {
+      "id": "10955247",
+      "title": "Samsung SDI develops tech to boost sodium battery cycle life 18-fold",
+      "url": "https://www.koreaherald.com/article/10955247",
+      "date": "Dec. 1, 2026",
+      "dateKo": "2026. 12. 1.",
+      "isoDate": "2026-12-01",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/01/news-p.v1.20261201.78d1b311a8954291ae7557c50d59958d_P1.jpg"
+    },
     {
       "id": "10955037",
       "title": "Kakao, Netmarble explore stablecoin payments for in-game purchases",
