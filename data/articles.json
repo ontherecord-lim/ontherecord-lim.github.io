@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-02T11:23:54+09:00",
+  "generatedAt": "2026-12-03T16:14:56+09:00",
   "articles": [
+    {
+      "id": "10956663",
+      "title": "Baemin’s delivery robots go 7,000 km a month on their own",
+      "url": "https://www.koreaherald.com/article/10956663",
+      "date": "Dec. 2, 2026",
+      "dateKo": "2026. 12. 2.",
+      "isoDate": "2026-12-02",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/02/news-p.v1.20261202.4b76ba0ebb1c4318b86fa73e672f409e_P1.jpg"
+    },
     {
       "id": "10956449",
       "title": "Innocean tops Korea Advertising Awards for second year with 3 grand prizes",
