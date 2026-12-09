@@ -1,6 +1,15 @@
 {
-  "generatedAt": "2026-12-09T03:21:36+09:00",
+  "generatedAt": "2026-12-09T20:17:53+09:00",
   "articles": [
+    {
+      "id": "10963976",
+      "title": "Musinsa draws 35,000 to Shanghai pop-up for Korean fashion",
+      "url": "https://www.koreaherald.com/article/10963976",
+      "date": "Dec. 9, 2026",
+      "dateKo": "2026. 12. 9.",
+      "isoDate": "2026-12-09",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/09/news-p.v1.20261209.9f42f62dbc1143aa883c56bfbb41a649_P1.jpg"
+    },
     {
       "id": "10962996",
       "title": "Samyang Foods launches Buldak Heat Rolls at US Kroger stores",
