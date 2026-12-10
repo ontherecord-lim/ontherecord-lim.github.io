@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-09T20:17:53+09:00",
+  "generatedAt": "2026-12-10T11:58:57+09:00",
   "articles": [
+    {
+      "id": "10965423",
+      "title": "[Photo News] Outback opens global first signature restaurant at IFC Mall in Seoul",
+      "url": "https://www.koreaherald.com/article/10965423",
+      "date": "Dec. 10, 2026",
+      "dateKo": "2026. 12. 10.",
+      "isoDate": "2026-12-10",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261210.a5684d34a94c4517b0a1a8cc745e0547_P1.jpg"
+    },
+    {
+      "id": "10965338",
+      "title": "Porsche Korea CEO expands global role after EV growth",
+      "url": "https://www.koreaherald.com/article/10965338",
+      "date": "Dec. 10, 2026",
+      "dateKo": "2026. 12. 10.",
+      "isoDate": "2026-12-10",
+      "image": "https://wimg.heraldcorp.com/news/cms/2026/12/10/news-p.v1.20261209.debacc14dd21471e9b39a425e9d289ba_P1.jpg"
+    },
     {
       "id": "10963976",
       "title": "Musinsa draws 35,000 to Shanghai pop-up for Korean fashion",
